@@ -33,7 +33,7 @@
     "lefthook": "^2.2.2",
     "oxfmt": "^0.74.0",
     "typescript": "^7.0.2",
-    "vite": "^8.3.5",
+    "vite": "^8.4.5",
     "vite-imagetools": "^12.0.2",
     "wrangler": "^4.172.1"
   }
