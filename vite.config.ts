@@ -31,6 +31,10 @@ export default defineConfig({
   resolve: { tsconfigPaths: true },
   server: {
     host: "0.0.0.0",
+    // Not Vite's default 5173, which other projects' dev servers use too.
+    // Taken: fail, instead of moving to a port the tests don't look at.
+    port: 5273,
+    strictPort: true,
     // This machine's name, to open the site from other devices.
     allowedHosts: [hostname().toLowerCase()],
   },

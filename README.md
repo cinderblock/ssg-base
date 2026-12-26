@@ -267,7 +267,7 @@ or changed images slow the build.
   enforces LF, so `.gitattributes` checks files out with LF (`eol=lf`), and a
   CRLF file fails `fmt:check` (`bun run fmt` converts it back). Don't "fix" line
   endings in this repo or sites made from it.
-- Append `?light` to any URL during development to force light mode (e.g., `http://localhost:5173/?light`).
+- Append `?light` to any URL during development to force light mode (e.g., `http://localhost:5273/?light`).
 - `public/favicon.svg` adapts to the user's light/dark mode preference with a
   `prefers-color-scheme` media query inside the SVG. The PNGs use its light
   colors.
