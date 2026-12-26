@@ -35,7 +35,7 @@ only. Requested 2026-12-09 (from the sharedcopper.com migration thread).
   adds `X-Robots-Tag: noindex`). `wrangler preview` needs the `previews` block.
 - `compatibility_date` 2026-12-09 (today; wrangler accepts it).
 - Preview port 4173 in `wrangler.jsonc` (`dev`), on `0.0.0.0`. Wrangler's
-  default 8787 is taken on noook (by `win-health --serve`), and 4173 is the
+  default 8787 is often taken, and 4173 is the
   port the old `vite preview` used.
 - `public/_headers` is new (the template had none): sharedcopper.com's
   security headers minus `form-action 'none'` (template sites may post forms to

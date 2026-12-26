@@ -1,3 +1,4 @@
+import { hostname } from "node:os";
 import { reactRouter } from "@react-router/dev/vite";
 import { imagetools } from "vite-imagetools";
 import { defineConfig } from "vite";
@@ -30,6 +31,7 @@ export default defineConfig({
   resolve: { tsconfigPaths: true },
   server: {
     host: "0.0.0.0",
-    allowedHosts: ["noook", "noook.tsl"],
+    // This machine's name, to open the site from other devices.
+    allowedHosts: [hostname().toLowerCase()],
   },
 });
